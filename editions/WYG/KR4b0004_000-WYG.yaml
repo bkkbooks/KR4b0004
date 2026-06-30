@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4b0004/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 曹
+  hash: sha256:3e1efbe39a5bd512373be088033f9f460d5cfbf52e66eabc2bee72591bf29559
+metadata:
+  title: 曹子建集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 07:41:07.518301'
+  source:
+    repository: kanripo
+    path: KR4b0004/KR4b0004_000.txt
+  image_base_urls:
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:6d023eaa3db3673fcee57df38abe5c03a241b8ddef65e8fc7726b9dad542a807
