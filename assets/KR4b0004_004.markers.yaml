@@ -22,6 +22,7 @@ markers:
   - {type: indent, offset: 7, content: 　　, id: KR4b0004_krp_004-bkkind4}
   - {type: variant, offset: 8, length: 1, content: 龜, SBCK: 􅀛}
   - {type: punctuation, offset: 10, content: (, id: KR4b0004_krp_004-bkkpn1}
+  - {type: voice, offset: 10, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 12, content: ), id: KR4b0004_krp_004-bkkpn2}
   - {type: 'kr:newline', offset: 12, content: '
 
@@ -465,6 +466,7 @@ markers:
   - {type: indent, offset: 1068, content: 　　, id: KR4b0004_krp_004-bkkind11}
   - {type: punctuation, offset: 1072, content: (, id: KR4b0004_krp_004-bkkpn3}
   - {type: variant, offset: 1072, length: 2, content: 并序, WYG: ''}
+  - {type: voice, offset: 1072, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 1074, content: ), id: KR4b0004_krp_004-bkkpn4}
   - {type: 'kr:newline', offset: 1074, content: '
 
@@ -688,6 +690,7 @@ markers:
   - {type: indent, offset: 1610, content: 　　, id: KR4b0004_krp_004-bkkind15}
   - {type: punctuation, offset: 1612, content: (, id: KR4b0004_krp_004-bkkpn5}
   - {type: variant, offset: 1612, length: 2, content: 并序, WYG: ''}
+  - {type: voice, offset: 1612, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 1614, content: ), id: KR4b0004_krp_004-bkkpn6}
   - {type: 'kr:newline', offset: 1614, content: '
 
@@ -898,4 +901,4 @@ markers:
   - {type: variant, offset: 2110, length: 0, content: '', WYG: 欽定四庫全書曹子建集巻五魏曹}
   - {type: page-break, offset: 2110, content: '', id: KR4b0004_WYG_005-1a, image: WYG1063/WYG1063-0279a.png}
   back: []
-hash: sha256:d782891912337ac1932c3d665c44eafb10057cad1f9f8da0e9d95e6a94fb4528
+hash: sha256:93e10f001f6a84059e7507e5dcc4e0ae1eedb047d977ad698b67bfcc21aad6b8

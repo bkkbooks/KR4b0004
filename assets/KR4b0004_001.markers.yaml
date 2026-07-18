@@ -24,6 +24,7 @@ markers:
   - {type: indent, offset: 7, content: 　　, id: KR4b0004_krp_001-bkkind5}
   - {type: punctuation, offset: 10, content: (, id: KR4b0004_krp_001-bkkpn1}
   - {type: variant, offset: 10, length: 2, content: 并序, WYG: ''}
+  - {type: voice, offset: 10, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 12, content: ), id: KR4b0004_krp_001-bkkpn2}
   - {type: 'kr:newline', offset: 12, content: '
 
@@ -110,6 +111,7 @@ markers:
   - {type: indent, offset: 193, content: 　　, id: KR4b0004_krp_001-bkkind7}
   - {type: punctuation, offset: 196, content: (, id: KR4b0004_krp_001-bkkpn3}
   - {type: variant, offset: 196, length: 2, content: 并序, WYG: ''}
+  - {type: voice, offset: 196, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 198, content: ), id: KR4b0004_krp_001-bkkpn4}
   - {type: 'kr:newline', offset: 198, content: '
 
@@ -152,6 +154,7 @@ markers:
   - {type: variant, offset: 274, length: 1, content: 玄, WYG: 𤣥}
   - {type: punctuation, offset: 277, content: (, id: KR4b0004_krp_001-bkkpn5}
   - {type: variant, offset: 277, length: 2, content: 并序, WYG: ''}
+  - {type: voice, offset: 277, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 279, content: ), id: KR4b0004_krp_001-bkkpn6}
   - {type: 'kr:newline', offset: 279, content: '
 
@@ -512,6 +515,7 @@ markers:
   - {type: indent, offset: 1148, content: 　　, id: KR4b0004_krp_001-bkkind12}
   - {type: punctuation, offset: 1151, content: (, id: KR4b0004_krp_001-bkkpn7}
   - {type: variant, offset: 1151, length: 2, content: 并序, WYG: ''}
+  - {type: voice, offset: 1151, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 1153, content: ), id: KR4b0004_krp_001-bkkpn8}
   - {type: 'kr:newline', offset: 1153, content: '
 
@@ -564,6 +568,7 @@ markers:
   - {type: variant, offset: 1267, length: 1, content: 又, WYG: ''}
   - {type: punctuation, offset: 1271, content: (, id: KR4b0004_krp_001-bkkpn9}
   - {type: variant, offset: 1271, length: 2, content: 并序, WYG: ''}
+  - {type: voice, offset: 1271, length: 2, name: note, id: n5}
   - {type: punctuation, offset: 1273, content: ), id: KR4b0004_krp_001-bkkpn10}
   - {type: 'kr:newline', offset: 1273, content: '
 
@@ -649,4 +654,4 @@ markers:
   - {type: variant, offset: 1446, length: 0, content: '', WYG: 欽定四庫全書曹子建集巻二魏曹}
   - {type: page-break, offset: 1446, content: '', id: KR4b0004_WYG_002-1a, image: WYG1063/WYG1063-0268a.png}
   back: []
-hash: sha256:bbebbdc16602a0cac7fd07e8928c92e46ab7eeac6e9916795a8db62a2d62637f
+hash: sha256:dd78b467e5c1380d9cc03520894a76706a87bde500d9d30630b5dad74fa82d7b

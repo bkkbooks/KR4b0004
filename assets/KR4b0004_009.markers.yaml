@@ -1617,6 +1617,7 @@ markers:
   - {type: line-break, offset: 4341, content: '', id: KR4b0004_SBCK_009-16a03}
   - {type: punctuation, offset: 4341, content: (, id: KR4b0004_krp_009-bkkpn1}
   - {type: variant, offset: 4341, length: 1, content: 氏, WYG: ''}
+  - {type: voice, offset: 4341, length: 3, name: note, id: n1}
   - {type: punctuation, offset: 4342, content: /, id: KR4b0004_krp_009-bkkpn2}
   - {type: punctuation, offset: 4344, content: ), id: KR4b0004_krp_009-bkkpn3}
   - {type: variant, offset: 4344, length: 1, content: 廻, WYG: 氏迴}
@@ -2912,6 +2913,7 @@ markers:
   - {type: page-break, offset: 7642, content: '', id: KR4b0004_WYG_009-26a, image: WYG1063/WYG1063-0320c.png}
   - {type: punctuation, offset: 7646, content: (, id: KR4b0004_krp_009-bkkpn4}
   - {type: variant, offset: 7646, length: 2, content: 并序, WYG: ''}
+  - {type: voice, offset: 7646, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 7648, content: ), id: KR4b0004_krp_009-bkkpn5}
   - {type: 'kr:newline', offset: 7648, content: '
 
@@ -3214,4 +3216,4 @@ markers:
   - {type: variant, offset: 8451, length: 0, content: '', WYG: 欽定四庫全書曹子建集巻十魏曹植撰}
   - {type: page-break, offset: 8451, content: '', id: KR4b0004_WYG_010-1a, image: WYG1063/WYG1063-0322a.png}
   back: []
-hash: sha256:25fc47851317102d14f903cd69ce1f5aa7c5e0ad031446e7315202fba4b73d4f
+hash: sha256:73b07501684ba67ee7f7dcd4bea3437b0e0ffe4d533b7ba2267e1a1196e23141
